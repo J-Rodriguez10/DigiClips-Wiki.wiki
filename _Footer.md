@@ -1,5 +1,5 @@
-**Owner:** TBD  
-**Last updated:** 2026-01-09  
+**Owner:** Jesus Rodriguez
+**Last updated:** 2026-01-10  
 **Status:** Draft
 
 Single sources of truth (links only)
