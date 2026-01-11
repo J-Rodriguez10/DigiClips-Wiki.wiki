@@ -3,12 +3,17 @@
 **Status:** Draft
 
 Single sources of truth (links only)
-- Requirements doc: https://example.com
-- Design doc: https://example.com
-- Project board: https://example.com
-- CI dashboard: https://example.com
-- Release artifacts: https://example.com
+- Requirements doc: https://docs.google.com/document/d/1DOdzdqR7ABVSqayOlj_f19vioPfoflFDAE7l-KGMsFw/edit?tab=t.0
+- Design doc: https://docs.google.com/document/d/1VOBfebUZyZ6naPV809BnqzRBds9-jhZfUYYWaLJmTaY/edit?usp=sharing
+- Project board: https://prpteam.atlassian.net/jira/software/projects/DIG/boards/2?atlOrigin=eyJpIjoiNzRlYWU0MjgxNGQ4NDc5Y2JlNjk3NTc3ODg3MWExNWUiLCJwIjoiaiJ9
+- CI dashboard: N/A
+- Release artifacts: N/A
 
 Other links
-- Repo: https://example.com
-- Contact: https://example.com
+- Repo: (Need Permission from Bob and Henry to view)
+  - SE: https://github.com/hbremers/SE
+  - Website: https://github.com/hbremers/Website
+- Contact:
+  - Jesus: rodrij23@oregonstate.edu
+  - Pramit: [add here]
+  - Humberto: [add here]
