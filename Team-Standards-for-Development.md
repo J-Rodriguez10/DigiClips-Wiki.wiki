@@ -94,3 +94,63 @@ npm test
 
 # full suite
 # Manual testing and log checking
+```
+
+---
+
+## Branching & Release
+
+**Branch model:**  
+  - Each team works in its own branch created from `main`
+
+**Branch naming:**  
+  - The branch needs to have the school name, team name, and year
+**Versioning/tagging:**  
+- Uses semantic versioning when applicable (MAJOR.MINOR.PATCH)
+
+**Release checklist:**  
+- [ ] Code builds successfully  
+- [ ] Changes tested manually  
+- [ ] No obvious errors in logs  
+- [ ] Demo or documentation updated if needed  
+- [ ] Changes reviewed before merging
+
+---
+
+## Coding Review
+
+**PR required:** Yes  
+
+**Required approvals:**  
+ - At least one reviewer (team member or sponsor)
+
+**Review checklist:**  
+- Code works as intended  
+- Code is readable  
+- Changes don't break previous features
+
+**When pair-programming is used:**  
+- Occasionally, when debugging or when extra help is needed
+
+---
+
+## CI/CD
+
+**Pipeline triggers:**  
+- Manual as of now
+
+**Stages:**  
+- 1)Build 2)test 3)deploy
+
+**Environments:**  
+- AWS Lightsail used for development and testing
+- Teams need to use their own AWS instance before changing or tweaking the shared AWS instance  
+- No separate staging or production environments
+
+**Ownership:**  
+- Deployments are handled manually by the team  
+- There are no CI/CD automations that the team is responsible for, but it may be added later if needed
+
+
+
+
