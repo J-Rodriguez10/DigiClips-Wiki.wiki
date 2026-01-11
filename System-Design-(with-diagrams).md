@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: Jesus Rodriguez, Pramit Patel, and Humberto Pineda | Last updated: 2026-01-10 | Status: Draft_
 
 # System Design (with diagrams)
 ## High-Level Architecture
@@ -34,10 +34,7 @@ This current design and plan work following these assumptions:
 
 With these assumptions, the boundaries and constraints are clearer.
 ## Diagram
-
-Use a simple diagram that communicates the main parts and how they talk.
-
-
+Here is a better way to visualize the tech stack:
 <img width="1058" height="426" alt="Fig 1. System architecture showing the relationship between user, Angular 19, AWS Lightsail, MySQL database, and media storage." src="https://github.com/user-attachments/assets/9b328d2b-6f99-441e-8910-c374d39dcee6" />
 
 Fig 1. System architecture showing the relationship between user, Angular 19, AWS Lightsail, MySQL database, and media storage.
