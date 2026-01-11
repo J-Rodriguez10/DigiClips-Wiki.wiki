@@ -21,7 +21,7 @@ This wiki is the **single source of truth** for the project. Keep this Home page
 </table>
 
 - ✅ = Finished rough draft
-- 🚧 = TBD
+- 🚧 = Waiting for more details, working on it
 ## REQUIRED: Must-have wiki pages (if applicable to your project)
 - [Project Overview & Goals](<Project Overview & Goals>) ✅
   - A one-page summary of the problem, who benefits, and what “success” looks like (a short demo checklist works well). This anchors the team and gives graders a clear lens for evaluation. 
