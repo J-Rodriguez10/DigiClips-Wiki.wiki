@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_ (We are now changing how Teams contribute to the repo!)
 
 # Team Standards for Development
 
@@ -66,6 +66,16 @@ The sprint focuses on accomplishing the previously agreed plans from the last se
   - Frontend and backend run without errors  
   - Logs and Google Dev Tools are used to check for problems
 
+### Planned test improvements
+As the project stabilizes, more test cases should be added to improve reliability.
+
+As of now, basic unit tests will include:
+- Basic unit test for backend API routes
+- Automated checks for syntax.
+
+Depending on which team you may work with, please ensure to include test cases accounting for the new features you are implementing.
+
+
 ---
 
 ### Test data
@@ -104,7 +114,11 @@ npm test
   - Each team works in its own branch created from `main`
 
 **Branch naming:**  
-  - The branch needs to have the school name, team name, and year
+  - The branch needs to have the school name, team name, and year (some combination that is clear)
+
+If confused on how to properly contribute to the main repo, the rules outlined in the `CONTRIBUTING.md` file will give tips on how to do so.
+
+The goal is to keep contributions consistent and reduce confusion, especially when multiple teams are working in the same repo.
 **Versioning/tagging:**  
 - Uses semantic versioning when applicable (MAJOR.MINOR.PATCH)
 
@@ -122,12 +136,20 @@ npm test
 **PR required:** Yes  
 
 **Required approvals:**  
- - At least one reviewer (team member or sponsor)
+ - At least one other reviewer (team member)
 
 **Review checklist:**  
 - Code works as intended  
 - Code is readable  
 - Changes don't break previous features
+
+In addition to the above checklist, repos have recently implemented a new PR template, which will make PRs easier.
+The template will ask devs:
+- What has changed?
+- How can the changes be tested?
+- And an optional space to include more context and links.
+
+Keeping a consistent template makes team coordination easier. Each PR will now include the basic details needed for other teams to understand what is currently being changed. This will also help with troubleshooting in the future. 
 
 **When pair-programming is used:**  
 - Occasionally, when debugging or when extra help is needed
