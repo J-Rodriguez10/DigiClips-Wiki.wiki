@@ -2,12 +2,13 @@
 
 ## Project Requirements
 
-The focus for this project is to move DigiClips to a hybrid setup, update Angular syntax, and document processes.
+The goal for the DigiClips project should always be to improve the scalability and efficiency of the project wherever needed. However, this should also be paired with clear documentation detailing what changes were added and the relationship between the different tech stacks.
 
 Key requirements include:
 - Application deployed and running on AWS Lightsail
 - Frontend syntax no longer has outdated Angular syntax
 - Documents/Guides stored in a public Google Drive folder to share
+- Documentation breaking down the new and improved appointment approach and setup
 
 The requirements are focused more on enhancements to DigiClips systems instead of adding new features.
 
@@ -19,6 +20,7 @@ The features that are within the scope of this project include:
 - DigiClips frontend deployed on AWS instead of only a local instance
 - Backend runs as a long-running service
 - Deployed backend has the capacity to connect to an on-premises database
+- Presenting a new and improved deployment structured with documentation 
 
 User experience is expected to stay mostly the same.
 
