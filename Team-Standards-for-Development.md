@@ -158,20 +158,21 @@ Keeping a consistent template makes team coordination easier. Each PR will now i
 
 ## CI/CD
 
-**Pipeline triggers:**  
-- Manual as of now
+The DigiClip's repository has been transitioning away from a manual setup to a more automatic workflow using CI/CD. The goal is to improve reliability and reduce errors that you would otherwise encounter when doing it manually. 
 
-**Stages:**  
-- 1)Build 2)test 3)deploy
+**Pipeline triggers:**
+Through GitHub's robust features, code pushed to the main repository can trigger automated workflows. For instance, when setting a pull request, validation steps may be triggered and must be verified before being able to merge. 
 
-**Environments:**  
-- AWS Lightsail used for development and testing
-- Teams need to use their own AWS instance before changing or tweaking the shared AWS instance  
-- No separate staging or production environments
+**Life Cycle / Stages:**
+The life cycle of this process consists of first building the front end or back end. Then, run validation and checks on the new feature. Finally, if everything passes with no errors, the code will be able to be deployed and reflected onto the AWS Lightsail instance. 
 
-**Ownership:**  
-- Deployments are handled manually by the team  
-- There are no CI/CD automations that the team is responsible for, but it may be added later if needed
+
+**Environments:**
+Currently, there is a shared AWS license that is used as the primary development environment. However, it is recommended and encouraged for contributors to set up their own instance before changing or modifying the shared instance. That way, testing is done in their own playground, rather than the sponsor's shared instance. In the future, teens may want to separate the staging and production environments for a better workflow.
+
+**Ownership:**
+The code base and deployment infrastructure are shared between all the teams working on Digi Clips. It is expected that future teams and their respective departments will continue to improve the CI/CD. For instance, the backend department would be responsible for continuing to add to the backend test cases. Finally, teams should continue to document main changes and complicated features so future teams can build off of them.
+
 
 
 
