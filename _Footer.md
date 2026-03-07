@@ -15,5 +15,5 @@ Other links
   - Website: https://github.com/hbremers/Website
 - Contact:
   - Jesus: rodrij23@oregonstate.edu
-  - Pramit: [add here]
-  - Humberto: [add here]
+  - Pramit: patepram@oregonstate.edu
+  - Humberto: pinedahu@oregonstate.edu
