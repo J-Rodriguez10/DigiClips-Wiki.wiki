@@ -5,11 +5,12 @@ _Owner: Jesus Rodriguez, Pramit Patel, Humberto Pineda | Last updated: 2026-01-1
 ### What is DigiClips?
 DigiClips is a multimedia digital service that provides users with the ability to retrieve clips, articles, and reports on recent events. This service is targeted towards independent reporters, journalists, or writers who are interested in receiving unbiased news for research purposes. 
 
+
 ### Problem
 As of now, DigiClips only provides access to authorized users and has been running mostly on premises. However, this setup has made it harder to manage and scale. That is why DigiClips has been moving towards a hybrid setup where parts remain on-premises, and other parts move to the cloud. By utilizing the hybrid structure, deploying, debugging, and troubleshooting should improve, which will set the groundwork for better scaling in the future.
 
 ### Goal
-To be exact, the goal is to modernize and deploy portions of DigiClip's codebase onto AWS Lightsail. This isn't meant to be a full revamp but rather a series of improvements to make DigiClips easier to manage and scale. Documentation and guides will need to be written to help future OSU students and team members during their onboarding process. In addition, since this is a massive project with multiple teams from all over working at the same time, it's expected that as team members we will wear multiple hats and help where our sponsors, Bob and Henry, see necessary. In the past, this has included updating the frontend framework from version 17 to version 19.
+To be exact, the goal is to modernize and deploy portions of DigiClip's codebase onto AWS Lightsail. This isn't meant to be a full revamp but rather a series of improvements to make DigiClips easier to manage and scale. Documentation and guides will need to be written to help future OSU students and team members during their onboarding process. In addition, since this is a massive project with multiple teams from all over working at the same time, it's expected that as team members we will wear multiple hats and help where our sponsors, Bob and Henry, see necessary. In the past, this has included updating the frontend framework from version 17 to version 19. Currently, it has shifted to creating a stronger infrastructure to streamline collaboration through CI, GitHub Workflows, and a better onboarding process.
 
 For this specific term, the key goals are the following:
 - Deploying DigiClips with a valid URL, opening it to the public
