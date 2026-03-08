@@ -39,9 +39,9 @@ This wiki is the **single source of truth** for the project. Keep this Home page
   - Step-by-step: how to get the code, set it up, run it, and where things live in the repo. Reduces setup time for new contributors and TAs and avoids “works on my machine.”
 - [Decision Log (short design notes)](<Decision Log (short design notes)>) 
   - Small entries with: the question, options, the choice, and why (date + owner). Prevents re-hashing old debates and shows your reasoning to graders.
-- [Release Plan & Notes (milestones/demos)](<Release Plan & Notes (milestones - demos)>)🚧
+- [Release Plan & Notes (milestones/demos)](<Release Plan & Notes (milestones - demos)>)
   - For each milestone: what’s new, how to try it, and known issues. Helps you plan demos, communicate change, and track progress over the term.
-- [Handoff, Reflection, and Future Work](<Handoff, Reflection, and Future Work>)🚧
+- [Handoff, Reflection, and Future Work](<Handoff, Reflection, and Future Work>)
   - Limits of the current build, “if we had two more weeks,” and tips for the next team. Shows thoughtful reflection and sets up continuity.
 
 ## Recommended pages (choose 3 or more)
