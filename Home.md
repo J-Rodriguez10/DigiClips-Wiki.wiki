@@ -46,9 +46,9 @@ This wiki is the **single source of truth** for the project. Keep this Home page
 
 ## Recommended pages (choose 3 or more)
 - [Your Choice – whatever makes sense for your project.](<Your Choice – whatever makes sense for your project.>)
-- [Risk Register & Mitigations](<Risk Register & Mitigations>) 🚧
-- [Glossary](<Glossary>) – project-specific terms and abbreviations. ✅
-- [FAQ](<FAQ>) – The beginnings of a knowledge base.  ✅
+- [Risk Register & Mitigations](<Risk Register & Mitigations>) 
+- [Glossary](<Glossary>) – project-specific terms and abbreviations. 
+- [FAQ](<FAQ>) – The beginnings of a knowledge base.  
 
 ## Demo checklist (definition of success)
 - [ ] DigiClips deployed on AWS Lightsail
