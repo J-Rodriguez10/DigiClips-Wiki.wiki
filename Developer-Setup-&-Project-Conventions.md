@@ -33,3 +33,25 @@ Assuming one has access to a local instance of the database, an active VPN conne
 5. Run `"npm start"` again on another terminal, but this time in the `"server"` directory for the backend
 
 Have both terminals/processes running before accessing the frontend URL to view the page.
+
+---
+
+## AWS Deployment & Onboarding Resources
+
+Because the DigiClips infrastructure involves several moving parts (AWS instance configuration, VPN setup, reverse proxy configuration, and backend process management), a detailed onboarding guide was created for future teams.
+
+These resources include:
+- Step-by-step AWS instance setup
+- Deployment instructions for the DigiClips Search Engine
+- Apache reverse proxy configuration
+- PM2 backend process management
+- OpenVPN configuration for database access
+- Troubleshooting steps discovered during this project
+
+Full onboarding and deployment materials can be found here:
+
+**AWS Setup & Deployment Guide:**  
+https://drive.google.com/drive/folders/10ycBRPInRjIWB6PWUdPVrpra8GGiB3Km?usp=sharing
+
+These materials include written documentation and supporting resources that walk through the full environment setup used during this project.
+
