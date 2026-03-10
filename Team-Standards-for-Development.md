@@ -172,6 +172,18 @@ npm test
 
 # full suite
 # Manual testing and log checking
+
+
+### Automated Testing (GitHub Actions)
+
+This repository includes **GitHub Actions workflows** that automatically run tests and system checks.
+
+Workflows are triggered when:
+
+- Code is **pushed** to `main` or `develop`
+- A **pull request** is opened
+- A workflow is **manually triggered**
+- Scheduled health checks run
 ```
 
 ---
