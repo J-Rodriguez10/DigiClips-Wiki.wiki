@@ -5,9 +5,11 @@
 * Applied AWS infrastructure and deployment knowledge to support the DigiClips cloud environment
 
 # Pramit Patel
-* Developed health check and automated testing scripts to monitor system performance and reliability
-* Implemented logging and monitoring tools to track application activity and assist with debugging
-* Assisted with AWS EC2 environment setup and configuration for the DigiClips infrastructure
+* CI/CD Pipeline by Developed health check and automated testing scripts to monitor system performance and reliability with Github Actions and Workflow 
+* Implemented logging and monitoring tools to track application activity and assist with debugging / linting
+* Set up a Demo / Test of AWS EC2 environment setup and configuration for the DigiClips infrastructure with RDS and CloudWatch implementation.
+* Assisted resolving HTTPS/TLS migration by troubleshooting the angular frontend and Node.Js backend and upgrade to angular 20
+
 
 # Jesus Rodriguez 
 * Designed a GitHub contribution workflow to standardize code submissions and repository management
