@@ -75,6 +75,74 @@ As of now, basic unit tests will include:
 
 Depending on which team you may work with, please ensure to include test cases accounting for the new features you are implementing.
 
+### Additional Tests Implemented 
+To improve reliability and monitoring, several automated tests and system checks were implemented using GitHub Actions workflow (.yml) files. These workflows run automatically in the CI/CD pipeline and periodically monitor system health.
+
+
+
+---
+
+### 1. Continuous Integration Pipeline (`PrP CI Pipeline`)
+
+This workflow automatically runs when code is **pushed** or when a **pull request is created** for the `main` or `develop` branches.
+
+The pipeline contains two main jobs:
+
+#### Backend Tests & Security Checks
+- Installs backend dependencies using `npm install`
+- Runs backend **linting** with `npm run lint` to detect syntax and style issues
+- Executes backend **unit tests** with `npm test`
+- Performs **security vulnerability scanning** using  
+  `npm audit --audit-level=high`
+
+These tests ensure that backend code remains stable, secure, and free of major dependency vulnerabilities.
+
+#### Frontend Tests & Linting
+- Installs frontend dependencies using `npm install`
+- Runs **frontend linting** using `npm run lint`
+- Executes **frontend tests** using `npm test`
+
+This verifies that the Angular frontend compiles correctly and that no syntax errors or failing tests exist before changes are merged.
+
+---
+
+### 2. Automated Site Health Monitoring (`Health & VPN Check`)
+
+This workflow runs **every 15 minutes** and can also be triggered manually using `workflow_dispatch`.
+
+It performs several automated system checks:
+
+- **Website Availability Test**
+  - Uses `curl` to verify that `https://ipzzystvdy.com` returns an HTTP `200` response.
+  - Ensures the public site is accessible.
+
+- **Database / VPN Connectivity Check**
+  - Sends a request to the API endpoint `/api/getCompanyName`.
+  - Detects failures such as HTTP `000`, `502`, or `503`, which may indicate:
+    - backend service failure
+    - database connection issues
+    - VPN tunnel disruption
+
+- **Frontend Server Verification**
+  - Confirms Apache is correctly serving the frontend application.
+  - Ensures that the web interface remains reachable.
+
+If any of these checks fail, the workflow exits with an error and alerts developers that the system may be down or partially unavailable.
+
+---
+
+### 3. Daily Backup Verification (`Daily Backup Verification`)
+
+This scheduled workflow runs one per day.
+
+Its purpose is to verify that the site is operational during the scheduled backup window.
+
+The workflow:
+- Sends a `curl` request to project URL.
+- Confirms the site returns an HTTP `200` response
+- Fails if the site is unavailable during the backup period
+
+This ensures that backups occur when the system is reachable and functioning correctly.
 
 ---
 
