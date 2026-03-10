@@ -96,3 +96,17 @@ Use short entries so decisions are easy to audit and do not require re-hashing.
 - **Decision:** Minimal templates with a small example
 - **Why:** Initially, the templates included multiple examples, but that was scrapped after receiving peer feedback. Instead, we opted for a concise template with a few clear examples.
 - **Consequences:** The templates now have enough details to give structure and avoid unnecessary bureaucracy that slows progress. 
+
+
+--- 
+### Entry 7
+ **Date:** 2026-02-26
+- **Owner:** Pramit Patel
+- **Question:** How should we run automated testing/health checks on services? 
+- **Options considered:**  
+  A) A full-system-wide health check is run daily
+  B) Targeted health checks
+- **Decision:** Targeted 
+- **Why:** Running full health checks daily is resource-heavy and would slow the CI/CD pipelines, and on-demand checks are missing early warnings.
+- **Consequences:** Reduce resource usage and faster pipeline runs; testing reveals lots of legacy code vulnerabilities. 
+
