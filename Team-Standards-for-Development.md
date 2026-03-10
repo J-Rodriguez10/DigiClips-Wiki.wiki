@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_ (We are now changing how Teams contribute to the repo!)
+Owner: Jesus Rodriguez, Pramit Patel, Humberto Pineda | Last updated: 2026-03-10 | Status: Draft
 
 # Team Standards for Development
 
