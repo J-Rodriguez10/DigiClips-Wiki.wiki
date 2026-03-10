@@ -2,6 +2,7 @@
 
 ## Start Here
 - [Home](<Home>)
+- [Individual Work [ALPHA REQUIREMENT]](<Individual Work [ALPHA REQUIREMENT]>)
 
 ## Required
 - [Project Overview & Goals](<Project Overview & Goals>)
