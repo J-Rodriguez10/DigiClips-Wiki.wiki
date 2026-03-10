@@ -51,7 +51,7 @@ This wiki is the **single source of truth** for the project. Keep this Home page
 - [FAQ](<FAQ>) – The beginnings of a knowledge base.  
 
 ## Demo checklist (definition of success)
-- [ ] DigiClips deployed on AWS Lightsail
+- [x] DigiClips deployed on AWS Lightsail
 - [ ] Users can register and log in
 - [ ] Email verification system works using AWS SES
 - [ ] Media transfer feature works for subscriber accounts
