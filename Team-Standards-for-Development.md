@@ -106,6 +106,14 @@ This verifies that the Angular frontend compiles correctly and that no syntax er
 
 ---
 
+#### Performance Testing
+- Runs after backend and frontend jobs pass
+- Executes the k6 load test (`testing/ks.js`) with **2,000 virtual users** over 30 seconds
+- Fails the pipeline if any of the following thresholds are exceeded:
+  - 95th percentile response time exceeds **500ms**
+  - 99th percentile response time exceeds **1000ms**
+  - Error rate exceeds **1%**
+
 ### 2. Automated Site Health Monitoring (`Health & VPN Check`)
 
 This workflow runs **every 15 minutes** and can also be triggered manually using `workflow_dispatch`.
@@ -143,6 +151,32 @@ The workflow:
 - Fails if the site is unavailable during the backup period
 
 This ensures that backups occur when the system is reachable and functioning correctly.
+
+
+---
+
+### 4. k6 Performance Load Test (`PrP CI Pipeline – Performance Job`)
+
+Runs automatically after the backend and frontend jobs pass in the CI pipeline.
+
+- Simulates **2,000 virtual users** over 30 seconds against the live deployment
+- Validates performance against defined thresholds:
+  - 95th percentile response time must be under **500ms**
+  - 99th percentile response time must be under **1000ms**
+  - Error rate must stay below **1%**
+- Uses `check()` assertions to validate HTTP 200 responses per request
+- Pipeline fails automatically if any threshold is not met
+
+---
+
+### 5. Hardened VPN Tunnel Recovery (`testing/healthcheck.sh`)
+
+A hardened tunnel recovery script that monitors and restores the VPN connection with retry logic and persistent logging.
+
+- Checks if the `tun0` interface is active
+- If the tunnel is down, attempts to restart OpenVPN up to **5 times** before giving up
+- Each attempt is logged with a timestamp to `/var/log/vpn-healthcheck.log`
+- Exits with an error code if all retries fail, indicating manual intervention is required
 
 ---
 
