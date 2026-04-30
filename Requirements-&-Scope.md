@@ -45,6 +45,7 @@ This project has limitations, which include:
 - Improper handling of the database resulted in the deletion of vital data
 - Misuse of AWS account resulting in high cost
 - Bugs arising in other parts of the system out of our scope
+- Legacy Vulnerabilities as result of an old program being converted to a cloud based program. 
 
 In order to limit these, team members will practice caution and check in with other team members, teams, and sponsors before changing anything important.
 
