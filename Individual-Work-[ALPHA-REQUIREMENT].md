@@ -3,13 +3,13 @@
 * Developed automated deployment and management scripts
 * Assisted with login, registration, and media transfer functionality integrated with Amazon SES
 * Applied AWS infrastructure and deployment knowledge to support the DigiClips cloud environment
-*Implemented AI-powered media summary feature using OpenAI API, including backend service integration and structured response handling
-*Designed and built RSS feed ingestion system using rss-parser to collect and normalize real-time media data
-*Integrated external News API for keyword-based media search and article collection
-*Developed basic web scraping service using Cheerio to extract content from non-API web sources
-*Created unified data storage system for collected media using JSON-based structure for normalization and future processing
-*Built and tested backend API routes for media collection and AI summarization workflows
-*Developed frontend UI component for report input and AI summary display using Angular
+* Implemented AI-powered media summary feature using OpenAI API, including backend service integration and structured response handling
+* Designed and built RSS feed ingestion system using rss-parser to collect and normalize real-time media data
+* Integrated external News API for keyword-based media search and article collection
+* Developed basic web scraping service using Cheerio to extract content from non-API web sources
+* Created unified data storage system for collected media using JSON-based structure for normalization and future processing
+* Built and tested backend API routes for media collection and AI summarization workflows
+* Developed frontend UI component for report input and AI summary display using Angular
 
 # Pramit Patel
 * CI/CD Pipeline by Developed health check and automated testing scripts to monitor system performance and reliability with Github Actions and Workflow 
