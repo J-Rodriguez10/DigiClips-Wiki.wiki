@@ -110,3 +110,29 @@ Use short entries so decisions are easy to audit and do not require re-hashing.
 - **Why:** Running full health checks daily is resource-heavy and would slow the CI/CD pipelines, and on-demand checks are missing early warnings.
 - **Consequences:** Reduce resource usage and faster pipeline runs; testing reveals lots of legacy code vulnerabilities. 
 
+
+---
+
+### Entry 8
+- **Date:** 2026-04-30
+- **Owner:** Pramit Patel
+- **Question:** How should the tunnel recovery script handle failed restart attempts?
+- **Options considered:**  
+  A) Single restart attempt with no logging  
+  B) Retry loop with persistent logging  
+- **Decision:** Retry loop with persistent logging to `/var/log/vpn-healthcheck.log`.
+- **Why:** One attempt was too fragile — if the tunnel didn't come back up immediately, the script would just quit with no record of what happened. Adding a retry loop and timestamped logs made failures actually diagnosable.
+- **Consequences:** Script now retries up to 5 times before giving up, and every attempt is logged, making it easier to debug when things go wrong.
+
+---
+
+### Entry 9
+- **Date:** 2026-04-30
+- **Owner:** Pramit Patel
+- **Question:** Should the k6 load test just collect data or actually enforce performance standards?
+- **Options considered:**  
+  A) Run the test and check results manually  
+  B) Add thresholds that fail the pipeline if not met  
+- **Decision:** Add thresholds that fail the pipeline.
+- **Why:** Just running the test and eyeballing results meant performance regressions could slip through unnoticed. Thresholds make the CI pipeline do the work instead.
+- **Consequences:** Pipeline now automatically fails if the deployment doesn't hold up under 2,000 VUs, so degraded performance gets caught before anything merges.
